@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Retire the superseded Gitea GitHub mirror workflow. Public mirrors use the authenticated local sync helper.
+
 ## v0.5.0
 
 - Add replayable worksheet body rows with explicit per-row numeric values and adapters for existing sheet snapshots.

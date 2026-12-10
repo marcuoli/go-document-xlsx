@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.5.1
+
+- Refresh Go to 1.27.5, go-atomicfile to v0.1.2, Unicode width and segmentation dependencies, x/sys, and the configured advisory scanner.
+
 - Retire the superseded Gitea GitHub mirror workflow. Public mirrors use the authenticated local sync helper.
 
 ## v0.5.0

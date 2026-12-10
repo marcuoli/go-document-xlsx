@@ -12,7 +12,9 @@ A saver writes to the caller-owned staging file without closing it. Publication 
 
 Use github.com/marcuoli/go-document-xlsx at v0.4.0 or later. When upgrading from v0.3.0 or earlier, update the module requirement and replace the github.com/marcuoli/go-xlsx-report prefix in imports; package names and APIs are unchanged.
 
-Go 1.27.3 is required. Run `scripts/validate.ps1 -Race -Scan` or `scripts/validate.sh --race --scan` using approved external storage. The runnable `examples/archive` consumer takes an explicit output file and demonstrates the generic ZIP sink. Read [architecture](docs/architecture.md), [contribution/comment rules](CONTRIBUTING.md) and [code management](docs/code-management.md).
+Module and build requirement: Go 1.27.5. Source compatibility with the released graph begins at Go 1.27.5, as required by go-atomicfile.
+
+Run `scripts/validate.ps1 -Race -Scan` or `scripts/validate.sh --race --scan` using approved external storage. The runnable `examples/archive` consumer takes an explicit output file and demonstrates the generic ZIP sink. Read [architecture](docs/architecture.md), [contribution/comment rules](CONTRIBUTING.md) and [code management](docs/code-management.md).
 
 License: UPL 1.0.
 

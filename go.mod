@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/marcuoli/go-atomicfile v0.1.2
-	github.com/mattn/go-runewidth v0.0.32
+	github.com/mattn/go-runewidth v0.0.33
 )
 
 require (
